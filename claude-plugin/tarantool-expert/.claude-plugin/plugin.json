@@ -1,0 +1,10 @@
+{
+  "name": "tarantool-expert",
+  "version": "0.1.2",
+  "description": "Community knowledge pack for Tarantool solution developers: schema design, Lua apps, replication/vshard topology, migrations, upgrades, repo analysis, and canonical Mermaid diagram templates. For repos and local/dev — not a live ops console for high-load clusters. Not affiliated with Tarantool LLC.",
+  "author": { "name": "muskmr", "email": "muskmr@gmail.com" },
+  "homepage": "https://github.com/muskmr/tarantool-expert-cursor-plugin",
+  "repository": "https://github.com/muskmr/tarantool-expert-cursor-plugin",
+  "license": "MIT",
+  "keywords": ["tarantool","community","in-memory","memtx","vinyl","vshard","lua","database","schema","replication","mermaid","migrations"]
+}

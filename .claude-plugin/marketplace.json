@@ -1,0 +1,12 @@
+{
+  "name": "tarantool-expert",
+  "owner": { "name": "muskmr", "email": "muskmr@gmail.com" },
+  "plugins": [
+    {
+      "name": "tarantool-expert",
+      "source": "./claude-plugin/tarantool-expert",
+      "description": "Community knowledge pack for Tarantool solution developers: schema, Lua apps, replication/vshard, migrations, upgrades, repo analysis, Mermaid templates.",
+      "version": "0.1.2"
+    }
+  ]
+}
